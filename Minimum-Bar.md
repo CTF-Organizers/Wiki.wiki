@@ -1,6 +1,7 @@
-# DRAFT - go to #minimum-bar for discussion
+# WORKING DRAFT
+## go to #minimum-bar for discussion and feedback
 
-In this page you can find a list of minimum requirements that every CTF competition should have. The target audience for this document is CTF organizers that wish to organize a CTF competition that follows the expectations of players in the community.
+In this page you can find a list of minimum requirements that every CTF competition should have. The target audience for this document is CTF organizers that wish to organize a CTF competition that follows the expectations of players in the community. If a requirement can't be met for some reason, players should know.
 
 # Format and Mechanics
 CTF competitions follow well understood mechanics, as such, it is important that when someone announces a CTF competition open to the public it satisfies players expectations. In specific, when someone uses the terms **Jeopardy-style CTF** or **Attack-Defense CTF**, they should follow the mechanics expected in such competitions. Deviations from these mechanics should be explicitly declared up-front, so players are not surprised when they start playing.
