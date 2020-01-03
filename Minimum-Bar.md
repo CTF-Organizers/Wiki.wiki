@@ -1,3 +1,5 @@
+# DRAFT - go to #minimum-bar for discussion
+
 In this page you can find a list of minimum requirements that every CTF competition must have. The target audience for this document is CTF organizers.
 
 # Format and Mechanics
